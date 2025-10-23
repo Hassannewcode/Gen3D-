@@ -1,0 +1,5 @@
+{
+  "name": "Gen3D AI",
+  "description": "An experimental AI application for generating 3D models from text prompts. Using advanced AI, it visualizes and describes potential 3D assets suitable for printing and digital art, inspired by Google Labs and Material Design 3.",
+  "requestFramePermissions": []
+}
